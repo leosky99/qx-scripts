@@ -1,0 +1,7 @@
+{
+  "name": "GitHub版本更新雷达",
+  "description": "每天9点检查GitHub仓库新Release，首次静默建基线，有新版才通知。导入后编辑任务，在脚本链接后加 #repos=owner/repo（多个英文逗号隔开）。",
+  "task": [
+    "0 9 * * * https://raw.githubusercontent.com/leosky99/qx-scripts/main/gh-radar.js#repos=, tag=GitHub版本更新雷达, enabled=true"
+  ]
+}

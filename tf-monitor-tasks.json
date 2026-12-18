@@ -1,0 +1,7 @@
+{
+  "name": "TestFlight名额监控",
+  "description": "每30分钟检查TF链接名额，开放才通知。导入后编辑任务，在脚本链接后加 #links=你的TF链接（多个英文逗号隔开）。",
+  "task": [
+    "*/30 * * * * https://raw.githubusercontent.com/leosky99/qx-scripts/main/tf-monitor.js#links=, tag=TestFlight名额监控, enabled=true"
+  ]
+}

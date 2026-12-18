@@ -1,0 +1,58 @@
+{
+  "name": "Leo在用签到任务",
+  "description": "圈X签到任务合集",
+  "tasks": [
+    {
+      "config": "0 10 * * * https://raw.githubusercontent.com/MaYIHEI/paperclip/refs/heads/main/app/wps/wps.js, tag=WPS签到, enabled=true",
+      "name": "WPS签到"
+    },
+    {
+      "config": "15 10 * * * https://raw.githubusercontent.com/MaYIHEI/paperclip/refs/heads/main/app/camscanner/camscanner.js, tag=扫描全能王签到, enabled=true",
+      "name": "扫描全能王签到"
+    },
+    {
+      "config": "37 7 * * * https://raw.githubusercontent.com/MaYIHEI/paperclip/refs/heads/main/miniprogram/miniso/miniso.js, tag=名创优品签到, enabled=true",
+      "name": "名创优品签到"
+    },
+    {
+      "config": "10 0 * * * https://raw.githubusercontent.com/MaYIHEI/paperclip/refs/heads/main/app/tenvideo/tenvideo.js, tag=腾讯视频签到, enabled=true",
+      "name": "腾讯视频签到"
+    },
+    {
+      "config": "10 9 * * * https://raw.githubusercontent.com/MaYIHEI/paperclip/refs/heads/main/app/amap/amap.js, tag=高德地图签到, enabled=true",
+      "name": "高德地图签到"
+    },
+    {
+      "config": "23 7 * * * https://raw.githubusercontent.com/MaYIHEI/paperclip/refs/heads/main/miniprogram/haidilao/haidilao.js, tag=海底捞签到, enabled=true",
+      "name": "海底捞签到"
+    },
+    {
+      "config": "25 8 * * * https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/pingme.js, tag=PingMe签到与5次视频, enabled=true",
+      "name": "PingMe签到与5次视频"
+    },
+    {
+      "config": "55 8 * * * https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/wetalk.js, tag=WeTalk签到与5次视频, enabled=true",
+      "name": "WeTalk签到与5次视频"
+    },
+    {
+      "config": "5 9,13,17,21,23 * * * https://raw.githubusercontent.com/MaYIHEI/paperclip/refs/heads/main/app/netease/netease.js, tag=网易云签到, enabled=true",
+      "name": "网易云签到"
+    },
+    {
+      "config": "30 7,12,19 * * * https://raw.githubusercontent.com/xiaotaiye88/qx-jd-scripts/master/pdd_manor.js?v=v20261209e, tag=拼多多果园, enabled=true",
+      "name": "拼多多果园"
+    },
+    {
+      "config": "1 0 * * * https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/mixc_signin.js, tag=一点万象签到, enabled=true",
+      "name": "一点万象签到"
+    },
+    {
+      "config": "0,5,10,15,20,25,30,35,40,45,50,55 * * * * https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/qqmusic.js, tag=QQ音乐全部任务, enabled=true",
+      "name": "QQ音乐全部任务"
+    },
+    {
+      "config": "15 8 * * * https://raw.githubusercontent.com/xiaotaiye88/qx-jd-scripts/master/unicom10010.js?v=v20261209f, tag=联通签到与通通乡村, enabled=true",
+      "name": "联通签到与通通乡村"
+    }
+  ]
+}
