@@ -1,0 +1,38 @@
+# Leo 全部抓取合集（Quantumult X 重写引用）
+# 含：QQ音乐/一点万象/PingMe/WeTalk/海底捞/网易云/拼多多果园/联通/WPS/扫描全能王/名创优品/腾讯视频/高德
+# 淘宝闪购、宜家抓CK含云上密钥，不进公开合集，单独保留原引用勿删。
+
+# QQ音乐
+^https:\/\/u6\.y\.qq\.com\/cgi-bin\/musics\.fcg\?.*_webcgikey=(?:GetSignInSummary|TaskActDataReport).* url script-request-body https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/qqmusic.js
+^https:\/\/tmead\.y\.qq\.com\/maproxy\/getInfo url script-request-body https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/qqmusic.js
+# 一点万象
+^https?:\/\/app\.mixcapp\.com\/mixc\/gateway url script-request-body https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/mixc_signin.js
+# PingMe
+^https:\/\/api\.pingmeapp\.net\/app\/(queryBalanceAndBonus|getProfile|getInviteCode|queryInviteInfo) url script-request-header https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/pingme.js
+^https:\/\/api\.pingmeapp\.net\/app\/getInviteCode url script-response-body https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/pingme.js
+# WeTalk
+^https:\/\/api\.wetalkapp\.com\/app\/(queryBalanceAndBonus|getProfile|getInviteCode|queryInviteInfo) url script-request-header https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/wetalk.js
+^https:\/\/api\.wetalkapp\.com\/app\/getInviteCode url script-response-body https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/wetalk.js
+# 海底捞
+^https:\/\/superapp-public\.kiwa-tech\.com\/activity\/wxapp\/signin\/(query|querySite|querySwitch|queryFragment|signin) url script-request-header https://raw.githubusercontent.com/MaYIHEI/paperclip/refs/heads/main/miniprogram/haidilao/haidilao.js
+# 网易云音乐
+^https:\/\/interface3\.music\.163\.com\/xeapi\/new\/yunbei\/ url script-request-header https://raw.githubusercontent.com/MaYIHEI/paperclip/refs/heads/main/app/netease/netease.js
+# 拼多多果园
+^https?://mobile\.yangkeduo\.com/ url script-request-header https://raw.githubusercontent.com/xiaotaiye88/qx-jd-scripts/master/pdd_manor.js?v=v20261209e
+^https?://api\.pinduoduo\.com/api/ url script-request-header https://raw.githubusercontent.com/xiaotaiye88/qx-jd-scripts/master/pdd_manor.js?v=v20261209e
+# 中国联通
+^https?://(loginxx|m\.client)\.10010\.com/mobileService/onLine\.htm url script-request-body https://raw.githubusercontent.com/xiaotaiye88/qx-jd-scripts/master/unicom10010.js?v=v20261209f
+^https?://(activity|act|m\.client)\.10010\.com/ url script-request-header https://raw.githubusercontent.com/xiaotaiye88/qx-jd-scripts/master/unicom10010.js?v=v20261209f
+# WPS
+^https:\/\/personal-act\.wps\.cn\/activity-rubik\/activity\/page_info url script-request-header https://raw.githubusercontent.com/MaYIHEI/paperclip/refs/heads/main/app/wps/wps.cookie.js
+# 扫描全能王
+^https:\/\/api-cs\.intsig\.net\/user\/cs\/get_user_attribute url script-request-header https://raw.githubusercontent.com/MaYIHEI/paperclip/refs/heads/main/app/camscanner/camscanner.cookie.js
+# 名创优品
+^https:\/\/member-center\.miniso\.com\/userinfo\/userinfo\/GetUserInfoV3 url script-request-header https://raw.githubusercontent.com/MaYIHEI/paperclip/refs/heads/main/miniprogram/miniso/miniso.js
+# 腾讯视频
+^https:\/\/pbaccess\.video\.qq\.com\/ url script-request-header https://raw.githubusercontent.com/MaYIHEI/paperclip/refs/heads/main/app/tenvideo/tenvideo.js
+# 高德地图
+^https:\/\/m5(-zb)?\.amap\.com\/ws\/yuece\/openapi\/activity\/current\/query url script-response-body https://raw.githubusercontent.com/MaYIHEI/paperclip/refs/heads/main/app/amap/amap.js
+^https:\/\/m5(-zb)?\.amap\.com\/ws\/(vip\/marketing-center\/member-card|user\/mileage\/signin\/calendar|member\/growth-value\/auto\/receive) url script-request-body https://raw.githubusercontent.com/MaYIHEI/paperclip/refs/heads/main/app/amap/amap.js
+
+hostname = u6.y.qq.com, tmead.y.qq.com, app.mixcapp.com, api.pingmeapp.net, api.wetalkapp.com, superapp-public.kiwa-tech.com, interface3.music.163.com, mobile.yangkeduo.com, api.pinduoduo.com, *.yangkeduo.com, loginxx.10010.com, m.client.10010.com, activity.10010.com, act.10010.com, personal-act.wps.cn, api-cs.intsig.net, member-center.miniso.com, pbaccess.video.qq.com, vip.video.qq.com, m5.amap.com, m5-zb.amap.com
