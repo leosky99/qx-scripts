@@ -1,0 +1,3 @@
+# QQ音乐广告放行（抓广告模板用）
+host, tmead.y.qq.com, direct
+host, tmeadcomm.y.qq.com, direct
