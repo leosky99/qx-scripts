@@ -47,7 +47,7 @@
       "name": "一点万象签到"
     },
     {
-      "config": "0,5,10,15,20,25,30,35,40,45,50,55 * * * * https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/qqmusic.js?v=2.0.0, tag=QQ音乐全部任务, enabled=true",
+      "config": "0,5,10,15,20,25,30,35,40,45,50,55 * * * * https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/qqmusic.js?v=2.0.1, tag=QQ音乐全部任务, enabled=true",
       "name": "QQ音乐全部任务"
     },
     {
