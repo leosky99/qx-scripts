@@ -1,0 +1,34 @@
+# 飞猪去广告（由 Loon 插件转换，作者：杏九）
+# 移除开屏/猜你喜欢/推广位/营销位/瀑布流，精简酒店/机票/火车票等页面
+
+^https?:\/\/(?:[^\/]*\.)?h-adashx\.ut\.fliggy\.com url reject
+^https?:\/\/(?:[^\/]*\.)?wgo\.mmstat\.com url reject
+^https?:\/\/(?:[^\/]*\.)?log\.mmstat\.com url reject
+^https?:\/\/(?:[^\/]*\.)?s-gm\.mmstat\.com url reject
+^https?:\/\/acs\.m\.taobao\.com\/gw\/mtop\.fliggy\.crm\.pageresources url reject-dict
+^https?:\/\/acs\.m\.taobao\.com\/gw\/mtop\.fliggy\.crm\.popresource url reject-dict
+^https?:\/\/acs\.m\.taobao\.com\/gw\/mtop\.fliggy\.crm\.screen\.predict url reject-dict
+^https?:\/\/acs\.m\.taobao\.com\/gw\/mtop\.trip\.my\.recommendcard url reject-dict
+^https?:\/\/acs\.m\.taobao\.com\/gw\/mtop\.fliggy\.tripzoo\.newcrowd\.couponlist url reject-dict
+^https?:\/\/acs\.m\.taobao\.com\/gw\/mtop\.trip\.marketing\.section url reject-dict
+^https?:\/\/acs\.m\.taobao\.com\/gw\/mtop\.trip\.hotel\.bnbguessyoulikev2 url reject-dict
+^https?:\/\/acs\.m\.taobao\.com\/gw\/mtop\.trip\.hotel\.guess\.recommend url reject-dict
+^https?:\/\/acs\.m\.taobao\.com\/gw\/mtop\.trip\.hotel\.homerecommend url reject-dict
+^https?:\/\/acs\.m\.taobao\.com\/gw\/mtop\.trip\.hotel\.hotelhome url reject-dict
+^https?:\/\/acs\.m\.taobao\.com\/gw\/mtop\.trip\.train\.coupon url reject-dict
+^https?:\/\/acs\.m\.taobao\.com\/gw\/mtop\.trip\.train\.queryrecommendroute url reject-dict
+^https?:\/\/acs\.m\.taobao\.com\/gw\/mtop\.fliggy\.recommend\.common\.guess\.tab\.feeds url reject-dict
+^https?:\/\/acs\.m\.taobao\.com\/gw\/mtop\.trip\.tfsug\.home\.topbanner url reject-dict
+^https?:\/\/acs\.m\.taobao\.com\/gw\/mtop\.trip\.traffic\.prefetchresource url reject-dict
+^https?:\/\/acs\.m\.taobao\.com\/gw\/mtop\.trip\.train\.homepage url reject-dict
+^https?:\/\/acs\.m\.taobao\.com\/gw\/mtop\.trip\.tfsug\.sug\.list url reject-dict
+^https?:\/\/acs\.m\.taobao\.com\/gw\/mtop\.trip\.cheap\.flight\.suggest url reject-dict
+^https?:\/\/acs\.m\.taobao\.com\/gw\/mtop\.trip\.train\.searchranklist url reject-dict
+^https?:\/\/acs\.m\.taobao\.com\/gw\/mtop\.trip\.bus\.bushomepage url reject-dict
+^https?:\/\/acs\.m\.taobao\.com\/gw\/mtop\.trip\.tfsug\.home url reject-dict
+^https?:\/\/acs\.m\.taobao\.com\/gw\/mtop\.trip\.traffic\.homepage\.gateway url reject-dict
+^https?:\/\/acs\.m\.taobao\.com\/gw\/mtop\.trip\.ftaxi\.promotion\.cards\.suggest url reject-dict
+^https?:\/\/acs\.m\.taobao\.com\/gw\/mtop\.trip\.hotel\.recommend url reject-dict
+^https:\/\/acs\.m\.taobao\.com\/gw\/mtop\.(?:fliggy\.crm\.screen\.availablesplashstrategies|trip\.badge\.query|trip\.search\.hotword\.rax|fliggy\.traveldetail\.ultron\.detail\.thirdscreen\.get|fliggy\.ssif\.pattern\.home|fliggy\.guide\.pattern\.route)\/[0-9.]+ url script-response-body https://raw.githubusercontent.com/xingjiu29/Fliggy/refs/heads/main/Fliggy.js
+
+hostname = acs.m.taobao.com
