@@ -1,0 +1,10 @@
+# 星驿付去广告（由 Loon 规则转换）
+# 开屏广告、首页横幅/弹窗/悬浮/我的页面推广、原生广告服务
+# 注：圈X 重写无法限定请求方法与 User-Agent，按 URL 拦截（reject 返回 404）
+# ac1.dcloud.net.cn 为 uni-app 通用广告服务，仅拦 /app/acs 路径
+
+^https:\/\/gtqt\.postar\.cn\/gtqt-mht-api\/appAdvertApi\/openAppAdvert(?:\?.*)? url reject
+^https:\/\/gtqt\.postar\.cn\/gtqt-mht-api\/appAdvertApi\/homePageAdvert(?:\?.*)? url reject
+^https:\/\/ac1\.dcloud\.net\.cn\/app\/acs(?:\?.*)? url reject
+
+hostname = gtqt.postar.cn, ac1.dcloud.net.cn
