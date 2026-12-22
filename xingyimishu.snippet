@@ -1,0 +1,8 @@
+# 星驿秘书去广告（由 Loon 规则转换）
+# 开屏广告、系统公告及弹窗
+# 注：圈X 重写无法限定请求方法，按 URL 拦截（reject 返回 404）
+
+^https:\/\/gtqt\.postar\.cn\/gtqt-mms-service\/appAdvertApi\/openAppAdvert(?:\?|$) url reject
+^https:\/\/(?:gtqt\.postar\.cn|gtqtpostar\.gtxygroup\.com)\/gtqt-mms-service\/popover\/unifyPopup(?:\?|$) url reject
+
+hostname = gtqt.postar.cn, gtqtpostar.gtxygroup.com
