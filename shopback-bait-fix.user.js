@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         ShopBack 检测误报修复
 // @namespace    leo.shopback
-// @version      1.1.0
+// @version      1.2.0
 // @description  ShopBack bait domains dead, local success response
 // @match        *://*.shopback.com.hk/*
 // @match        *://*.shopback.com/*
@@ -10,7 +10,7 @@
 // ==/UserScript==
 (function () {
   'use strict';
-  const bait = /(lashou|daodao)\.com/i;
+  const bait = /(lashou|daodao)\.com|doubleclick\.net|googlesyndication\.com|googleadservices\.com|googletagmanager\.com|google-analytics\.com|connect\.facebook\.net|adsbygoogle|pagead2/i;
   const blank = 'data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==';
   const origFetch = window.fetch;
   window.fetch = function (input, init) {
