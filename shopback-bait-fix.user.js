@@ -1,8 +1,8 @@
 // ==UserScript==
 // @name         ShopBack 检测误报修复
 // @namespace    leo.shopback
-// @version      1.0.0
-// @description  ShopBack 试探域名 lashou/daodao 已死导致误报广告阻挡，本地应答成功
+// @version      1.1.0
+// @description  ShopBack bait domains dead, local success response
 // @match        *://*.shopback.com.hk/*
 // @match        *://*.shopback.com/*
 // @run-at       document-start
@@ -10,7 +10,8 @@
 // ==/UserScript==
 (function () {
   'use strict';
-  const bait = /(^|\.)(lashou|daodao)\.com/i;
+  const bait = /(lashou|daodao)\.com/i;
+  const blank = 'data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==';
   const origFetch = window.fetch;
   window.fetch = function (input, init) {
     const url = typeof input === 'string' ? input : (input && input.url) || '';
@@ -37,5 +38,29 @@
       return;
     }
     return origSend.apply(this, arguments);
+  };
+  const desc = Object.getOwnPropertyDescriptor(HTMLImageElement.prototype, 'src');
+  Object.defineProperty(HTMLImageElement.prototype, 'src', {
+    get: desc.get,
+    set: function (v) { desc.set.call(this, bait.test(String(v)) ? blank : v); }
+  });
+  const origSetAttr = Element.prototype.setAttribute;
+  Element.prototype.setAttribute = function (name, value) {
+    if ((name === 'src' || name === 'href') && bait.test(String(value))) value = blank;
+    return origSetAttr.call(this, name, value);
+  };
+  const origAppend = Node.prototype.appendChild;
+  Node.prototype.appendChild = function (node) {
+    try {
+      const u = node && (node.src || node.href);
+      if (u && bait.test(String(u))) {
+        if (node.tagName === 'SCRIPT') {
+          setTimeout(() => { node.dispatchEvent(new Event('load')); if (node.onload) node.onload(); }, 0);
+          return node;
+        }
+        node.src = blank;
+      }
+    } catch (e) {}
+    return origAppend.call(this, node);
   };
 })();
