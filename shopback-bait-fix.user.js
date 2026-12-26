@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         ShopBack 检测误报修复
 // @namespace    leo.shopback
-// @version      1.2.0
+// @version      1.3.0
 // @description  ShopBack bait domains dead, local success response
 // @match        *://*.shopback.com.hk/*
 // @match        *://*.shopback.com/*
@@ -63,4 +63,8 @@
     } catch (e) {}
     return origAppend.call(this, node);
   };
+
+  const css = '.adsbox,.ad-banner,.adbox,.banner-ads,#ads,.ads,.advertisement{display:block!important;height:10px!important;width:10px!important;visibility:visible!important;opacity:1!important}';
+  const addCss = () => { const s=document.createElement('style'); s.textContent=css; (document.head||document.documentElement).appendChild(s); };
+  if (document.head) addCss(); else document.addEventListener('DOMContentLoaded', addCss);
 })();
