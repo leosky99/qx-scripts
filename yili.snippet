@@ -1,6 +1,6 @@
-#!name=活力伊利抓取
-#!desc=打开活力伊利小程序自动抓 access-token
-[rewrite_local]
+#!name = 活力伊利抓取
+#!desc = 打开活力伊利小程序自动抓 access-token
+
 ^https:\/\/msmarket\.msx\.digitalyili\.com\/gateway\/api\/ url script-request-header https://raw.githubusercontent.com/leosky99/qx-scripts/main/yili.js
-[mitm]
+
 hostname = msmarket.msx.digitalyili.com
