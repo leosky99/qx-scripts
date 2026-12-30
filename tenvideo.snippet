@@ -1,0 +1,12 @@
+# 腾讯视频签到抓取（WowYiJiu tenvideo.js v1.0.3，Leo 放宽版 2026-12-30）
+# 原版只认 ReadTaskList 接口，现在 App 进会员中心不再调它，主 Cookie 抓不到。
+# 放宽版：vip.video.qq.com 任意带 main_login 的请求都抓 txspCookie。
+# 抓取：打开腾讯视频 App → 我的 → 视频VIP 进会员中心，等通知 Cookie 写入/更新成功；
+#       网页版登录刷新抓 refreshCookie/refreshBody。抓完关掉本重写。
+# 定时任务（task_local，每天07:05）：
+# 5 7 * * * https://raw.githubusercontent.com/leosky99/qx-scripts/main/tenvideo.js, tag=腾讯视频签到, enabled=true
+^https:\/\/vip\.video\.qq\.com\/ url script-request-header https://raw.githubusercontent.com/leosky99/qx-scripts/main/tenvideo.js
+^https:\/\/pbaccess\.video\.qq\.com\/trpc\.videosearch\.hot_rank\.HotRankServantHttp\/HotRankHttp url script-request-header https://raw.githubusercontent.com/leosky99/qx-scripts/main/tenvideo.js
+^https:\/\/pbaccess\.video\.qq\.com\/trpc\.video_account_login\.web_login_trpc\.WebLoginTrpc\/NewRefresh url script-request-body https://raw.githubusercontent.com/leosky99/qx-scripts/main/tenvideo.js
+
+hostname = vip.video.qq.com, pbaccess.video.qq.com
