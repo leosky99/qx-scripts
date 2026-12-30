@@ -20,7 +20,7 @@ function headers(token) {
     "scene": "1256",
     "xweb_xhr": "1",
     "content-type": "application/json",
-    "referer": "https://servicewechat.com/wx06af0ef532292cd3/928/page-frame.html",
+    "referer": "https://servicewechat.com/",
     "user-agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 27_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 MicroMessenger/8.0.81 NetType/WIFI Language/zh_CN"
   };
 }
