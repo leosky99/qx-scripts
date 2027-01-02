@@ -1,6 +1,6 @@
 // ==UserScript==
-// @name               Userscript+ : Show Site All UserJS
-// @name:zh-CN         Userscript+ : 显示当前网站所有可用的UserJS脚本
+// @name               脚本发现安装
+// @name:zh-CN         脚本发现安装
 // @name:zh-TW         Userscript+ : 顯示當前網站所有可用的UserJS腳本
 // @name:ja            Userscript+：現在のサイトの利用可能なすべてのUserJSスクリプトを表示
 // @name:ru            Userscript+ : Показать пользовательские скрипты (UserJS) для сайта
@@ -8,7 +8,7 @@
 // @name:tr            Userscript+ : Bu sitede kullanılabilir tüm UserJS betiklerini göster
 // @name:it            Userscript+ : Mostra tutti gli script UserJS disponibili per questo sito
 // @namespace          https://github.com/jae-jae/Userscript-Plus
-// @version            3.0.2-safari2
+// @version            3.0.2-safari3
 // @author             Jaeger
 // @description        Show all available UserJS scripts for the current website, with quick search, filtering, and one-click install.
 // @description:zh-CN  显示当前网站所有可用的 UserJS 脚本，支持快速搜索、筛选与一键安装。
